@@ -1,0 +1,94 @@
+Stitch Proprietary Software License
+Version 1.0 — November 2026
+
+Copyright (C) 2026 Caiws Solution. All rights reserved.
+
+DEFINITIONS
+
+"Software" means the Stitch operating system, including the kernel, graphical
+shell, built-in applications, installer, package manager, and all associated
+source code, object code, documentation, and resource files distributed under
+this license.
+
+"Caiws Solution" means the licensor and copyright holder of the Software.
+
+"You" (or "Your") means the individual or legal entity exercising rights under
+this license.
+
+GRANT OF RIGHTS
+
+Subject to the terms and conditions of this license, Caiws Solution grants You
+a non-exclusive, non-transferable, limited right to:
+
+1. Download, install, and run the Software on hardware You own or control, solely
+   for personal evaluation, educational, or non-commercial development purposes.
+
+2. Study the source code for personal learning purposes.
+
+3. Submit bug reports, suggestions, and contributions to the official Stitch
+   repository, subject to the Contributor License Agreement (CLA).
+
+RESTRICTIONS
+
+You may NOT, without prior written permission from Caiws Solution:
+
+1. Distribute, sublicense, sell, rent, lease, or transfer the Software or any
+   derivative work to any third party.
+
+2. Remove or alter any proprietary notices, labels, or marks on the Software.
+
+3. Use the Software, the "Stitch" name, the "Caiws Solution" name, or any
+   associated trade dress for commercial purposes, including but not limited to
+   shipping products, providing services, or generating revenue.
+
+4. Incorporate the Software or substantial portions thereof into another product
+   without a separate OEM/commercial license from Caiws Solution.
+
+5. Reverse-engineer, decompile, or disassemble any binary-only components of
+   the Software, except to the extent permitted by applicable law.
+
+COMMERCIAL LICENSING
+
+Commercial use — including OEM integration, enterprise deployment, educational
+institution licensing, or redistribution — requires a separate written commercial
+license agreement with Caiws Solution. Contact: compactcodebrasil@gmail.com
+
+CONTRIBUTIONS
+
+By submitting a pull request or patch to the official repository, You grant
+Caiws Solution a perpetual, worldwide, royalty-free, irrevocable license to use,
+reproduce, modify, and distribute Your contribution as part of the Software under
+any license Caiws Solution chooses, including this license or future versions.
+
+DISCLAIMER OF WARRANTIES
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. CAIWS SOLUTION DOES NOT
+WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL CAIWS SOLUTION BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+LOSS OF DATA, LOSS OF PROFITS, OR BUSINESS INTERRUPTION) ARISING OUT OF OR
+RELATED TO THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+GOVERNING LAW
+
+This license is governed by the laws of the Federative Republic of Brazil. Any
+disputes shall be resolved in the courts of Brazil, applying the Brazilian
+Consumer Defense Code (CDC — Law 8.078/1990) and the Brazilian General Data
+Protection Law (LGPD — Law 13.709/2018) where applicable.
+
+TERMINATION
+
+This license is effective until terminated. It terminates automatically if You
+breach any of its terms. Upon termination You must destroy all copies of the
+Software in Your possession.
+
+---
+
+For commercial licensing, OEM agreements, or any inquiries:
+Caiws Solution — compactcodebrasil@gmail.com
