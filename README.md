@@ -2,7 +2,7 @@
 
 O Caiws OS é um sistema operacional brasileiro para PCs de 64 bits, com kernel, interface gráfica e instalador próprios. Conheça em [caiws-site.vercel.app](https://caiws-site.vercel.app).
 
-**[Baixar a ISO mais recente](https://github.com/Wilton-compactcode/caiws-os-releases/releases/latest/download/caiws-os.iso)** · [Todas as versões](https://github.com/Wilton-compactcode/caiws-os-releases/releases)
+**[Máquina pronta para o VirtualBox](https://github.com/Wilton-compactcode/caiws-os-releases/releases/latest/download/caiws-os-virtualbox.ova)** · **[ISO para PC e outros emuladores](https://github.com/Wilton-compactcode/caiws-os-releases/releases/latest/download/caiws-os.iso)** · [Todas as versões](https://github.com/Wilton-compactcode/caiws-os-releases/releases)
 
 Não é preciso ter conta no GitHub para baixar.
 
@@ -10,13 +10,31 @@ Não é preciso ter conta no GitHub para baixar.
 
 ## Testar no VirtualBox
 
-1. Crie uma máquina nova do tipo **Other/Unknown (64-bit)**.
+O jeito mais fácil é a máquina pronta, já configurada:
+
+1. Baixe o arquivo `caiws-os-virtualbox.ova` e abra-o com dois cliques, ou use **Arquivo → Importar Appliance** no VirtualBox.
+2. Confirme em **Finalizar** e ligue a máquina **Caiws OS**.
+3. Clique em **Experimentar sem instalar**, ou em **Continuar** para instalar no disco virtual. Depois de instalar, ela já inicia pelo disco.
+
+Se o mouse ficar preso na janela, aperte o **Ctrl direito**.
+
+### Criar a máquina à mão, com a ISO
+
+O VirtualBox sugere 64 MB de memória para este tipo de sistema, e com isso ele não abre. Confira cada item:
+
+1. Crie uma máquina nova do tipo **Other/Unknown (64-bit)**. O "Other/Unknown", sem o 64-bit, não serve.
 2. Memória: **2048 MB**. Processadores: **1**. Deixe a opção **EFI desligada**.
 3. Disco: **8 GB**, ligado a uma controladora **SATA**. O instalador não usa discos IDE.
 4. Rede: em Avançado, escolha a placa **Intel PRO/1000 MT Desktop (82540EM)**.
 5. Mouse: deixe em **Mouse PS/2**.
 6. Coloque a `caiws-os.iso` na unidade de CD e inicie.
 7. Clique em **Experimentar sem instalar** ou siga com a instalação. Depois de instalar, tire a ISO da unidade.
+
+### Se aparecer um erro ao ligar
+
+- **"This CPU does not support 64-bit mode"**: a máquina foi criada como 32 bits. Troque a versão para Other/Unknown (64-bit).
+- **"Out of memory"**: aumente a memória para 2048 MB.
+- **O instalador não mostra o disco**: ligue o disco a uma controladora SATA.
 
 ## Testar em um PC
 
