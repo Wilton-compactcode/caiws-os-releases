@@ -1,6 +1,6 @@
 # Caiws OS: downloads
 
-O Caiws OS é um sistema operacional brasileiro para PCs de 64 bits, com kernel, interface gráfica e instalador próprios. Conheça em [caiws-site.vercel.app](https://caiws-site.vercel.app).
+O Caiws OS é um sistema operacional brasileiro para PCs de 64 bits, com kernel, interface gráfica e instalador próprios. Conheça em [www.caiwsos.com.br](https://www.caiwsos.com.br/).
 
 **[Máquina pronta para o VirtualBox](https://github.com/Wilton-compactcode/caiws-os-releases/releases/latest/download/caiws-os-virtualbox.ova)** · **[ISO para PC e outros emuladores](https://github.com/Wilton-compactcode/caiws-os-releases/releases/latest/download/caiws-os.iso)** · [Todas as versões](https://github.com/Wilton-compactcode/caiws-os-releases/releases)
 
