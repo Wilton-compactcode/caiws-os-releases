@@ -139,7 +139,34 @@ em `LICENSE.txt`.
 
 ---
 
-## 9. Ausência de Outros Componentes de Terceiros
+## 9. Navegador Stitch (feito a partir do Firefox)
+
+**Uso:** navegador do sistema, que vem na ISO como pacote separado. O WhatsApp também abre com ele: o pacote do WhatsApp só tem configuração e ícone, e mostra o site `web.whatsapp.com`.  
+**Origem:** Firefox ESR 153.9.0, do pacote `firefox-esr` do Debian 12, com as bibliotecas alsa-lib, libevent, libvpx, libX11 e NSPR, também do Debian.  
+**Mudanças:** nome, ícones, desenhos, textos da tela "Sobre" e preferências. O programa compilado é o do Debian, sem mudanças. Os arquivos trocados vão no próprio pacote, em formato aberto (texto e imagens).  
+**Licenças:** Firefox e NSPR sob a Mozilla Public License 2.0 (https://www.mozilla.org/MPL/2.0/), com partes de terceiros sob outras licenças livres; alsa-lib sob LGPL versão 2.1 ou posterior; libevent e libvpx sob BSD; libX11 sob MIT.  
+**Código-fonte:** o arquivo `navegador-stitch-fontes.tar`, na mesma página de download da ISO.
+
+O Navegador Stitch não é um produto da Mozilla nem tem o apoio dela. Firefox e
+Mozilla são marcas da Fundação Mozilla. WhatsApp é marca da Meta, que não fez nem
+apoia este pacote.
+
+---
+
+## 10. Base dos programas Linux (linux-base)
+
+**Uso:** pacote separado, na ISO, com as bibliotecas que o Navegador Stitch e outros programas Linux com janela dividem.  
+**Origem:** 78 pacotes-fonte do Debian 12, com os programas e bibliotecas sem mudanças. Entre eles: glibc, GTK 3, GLib, Pango, Cairo, FreeType, Fontconfig, HarfBuzz, GnuTLS, D-Bus, systemd, o servidor X (xorg-server) e as fontes DejaVu. A ponte entre o servidor X e as janelas do sistema é do Caiws.  
+**Licenças:** GPL, LGPL, MIT, BSD e outras licenças livres, conforme o pacote.  
+**Código-fonte:** o arquivo `linux-base-fontes.tar`, na mesma página de download da ISO.
+
+Nos dois casos, a lista de pacotes e versões está em `FONTES.txt`, dentro do arquivo de
+código-fonte, e a licença de cada um em `debian/copyright`. O pacote instalado leva os
+mesmos avisos em `/usr/share/doc`.
+
+---
+
+## 11. Ausência de Outros Componentes de Terceiros
 
 Salvo os listados acima, o Stitch **não incorpora** código de terceiros,
 bibliotecas externas (libc, OpenSSL, etc.) ou dependências em tempo de execução.
@@ -151,4 +178,4 @@ gráfica e aplicativos integrados são implementações originais de Caiws Solut
 *Para reportar violações de licença ou solicitar informações adicionais:*  
 **Caiws Solution** — compactcodebrasil@gmail.com
 
-*Última atualização: Novembro de 2026*
+*Última atualização: Dezembro de 2026*
