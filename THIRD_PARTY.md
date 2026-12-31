@@ -169,7 +169,29 @@ em `LICENSE.txt`.
 
 ---
 
-## 9. NetSurf e bibliotecas do Debian
+## 9. Compartilhar Tela e cloudflared
+
+**Uso:** app da App Store, instalado como pacote separado (`packages/compartilhar-tela`). O `cloudflared` é o original, sem mudanças, baixado e conferido por `scripts/baixa_cloudflared.sh`; o app que o liga é do Caiws.  
+**Versão:** cloudflared 2026.12.2  
+**Repositório:** https://github.com/cloudflare/cloudflared  
+**Licença:** Apache License 2.0. O texto vai no pacote, em `LICENSE-cloudflared.txt`.  
+**Serviço:** o endereço público é um Quick Tunnel da Cloudflare, sem conta e sem garantia de disponibilidade, sujeito aos termos dela.  
+**Bibliotecas:** jpeg-encoder, aes-gcm, egui e outras bibliotecas Rust sob MIT, Apache-2.0 e licenças parecidas; a lista de autoridades certificadoras é da Mozilla (CDLA-Permissive-2.0).
+
+---
+
+## 10. Caiws Player e mpv
+
+**Uso:** app da App Store, instalado como pacote separado (`packages/caiws-player`). É o mpv com janela própria para o Caiws OS (`vo_stitch.c`), textos em português (`player.patch`) e tela inicial (`conf/`), num executável estático.  
+**Versão:** mpv 0.42.0  
+**Repositório:** https://github.com/mpv-player/mpv  
+**Licença:** GNU General Public License, versão 2 ou posterior; vale para o app inteiro. Os textos vão no pacote, em `LICENSE.txt`.  
+**Código-fonte:** https://github.com/mpv-player/mpv/tree/v0.42.0 e as mudanças em `packages/caiws-player`. `scripts/build_player.sh` baixa tudo nas versões usadas, confere e refaz o programa.  
+**Bibliotecas:** FFmpeg 8.1.4 (LGPL-2.1+), libplacebo 7.387.0 (LGPL-2.1+), alsa-lib 1.2.16.1 (LGPL-2.1+), FriBidi 1.0.18 (LGPL-2.1+), libass 0.17.5 (ISC), FreeType 2.15.0 (FTL), HarfBuzz 15.2.0 (MIT), dav1d 1.6.0 (BSD-2-Clause), Lua 5.2.4 (MIT) e zlib 1.4 (Zlib). A fonte Inter é OFL-1.1.
+
+---
+
+## 11. NetSurf e bibliotecas do Debian
 
 **Uso:** navegador que vem na ISO, como pacote separado. Programa e bibliotecas são os binários do Debian 12, sem mudanças; só a biblioteca de janela (libSDL) é do Caiws.
 **Licenças:** NetSurf sob GPL versão 2; as bibliotecas (glibc, GnuTLS, OpenSSL, curl, FreeType e outras) sob GPL, LGPL, MIT, Apache-2.0 e outras licenças livres.
@@ -177,7 +199,7 @@ em `LICENSE.txt`.
 
 ---
 
-## 10. Navegador Caiws OS (feito a partir do Firefox)
+## 12. Navegador Caiws OS (feito a partir do Firefox)
 
 **Uso:** navegador do sistema, que vem na ISO como pacote separado. O WhatsApp também abre com ele: o pacote do WhatsApp só tem configuração e ícone, e mostra o site `web.whatsapp.com`.  
 **Origem:** Firefox ESR 153.9.0, do pacote `firefox-esr` do Debian 12, com as bibliotecas alsa-lib, libevent, libvpx, libX11 e NSPR, também do Debian.  
@@ -191,7 +213,7 @@ apoiam este pacote.
 
 ---
 
-## 11. Base dos programas Linux (linux-base)
+## 13. Base dos programas Linux (linux-base)
 
 **Uso:** pacote separado, na ISO, com as bibliotecas que o Navegador Caiws OS e outros programas Linux com janela dividem.  
 **Origem:** 78 pacotes-fonte do Debian 12, com os programas e bibliotecas sem mudanças. Entre eles: glibc, GTK 3, GLib, Pango, Cairo, FreeType, Fontconfig, HarfBuzz, GnuTLS, D-Bus, systemd, o servidor X (xorg-server) e as fontes DejaVu. A ponte entre o servidor X e as janelas do sistema é do Caiws.  
@@ -204,7 +226,7 @@ mesmos avisos em `/usr/share/doc`.
 
 ---
 
-## 12. Ausência de Outros Componentes de Terceiros
+## 14. Ausência de Outros Componentes de Terceiros
 
 Salvo os listados acima, o Caiws OS **não incorpora** código de terceiros,
 bibliotecas externas (libc, OpenSSL, etc.) ou dependências em tempo de execução.
