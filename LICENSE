@@ -1,11 +1,11 @@
-Stitch Proprietary Software License
+Caiws OS Proprietary Software License
 Version 1.0 — November 2026
 
 Copyright (C) 2026 Caiws Solution. All rights reserved.
 
 DEFINITIONS
 
-"Software" means the Stitch operating system, including the kernel, graphical
+"Software" means the Caiws OS operating system, including the kernel, graphical
 shell, built-in applications, installer, package manager, and all associated
 source code, object code, documentation, and resource files distributed under
 this license.
@@ -25,7 +25,7 @@ a non-exclusive, non-transferable, limited right to:
 
 2. Study the source code for personal learning purposes.
 
-3. Submit bug reports, suggestions, and contributions to the official Stitch
+3. Submit bug reports, suggestions, and contributions to the official Caiws OS
    repository, subject to the Contributor License Agreement (CLA).
 
 RESTRICTIONS
@@ -37,7 +37,7 @@ You may NOT, without prior written permission from Caiws Solution:
 
 2. Remove or alter any proprietary notices, labels, or marks on the Software.
 
-3. Use the Software, the "Stitch" name, the "Caiws Solution" name, or any
+3. Use the Software, the "Caiws OS" name, the "Caiws Solution" name, or any
    associated trade dress for commercial purposes, including but not limited to
    shipping products, providing services, or generating revenue.
 

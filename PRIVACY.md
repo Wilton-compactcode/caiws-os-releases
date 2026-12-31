@@ -1,8 +1,8 @@
 # Política de Privacidade
-## Stitch — Versão 1.0
+## Caiws OS — Versão 1.0
 ### Caiws Solution — Novembro de 2026
 
-Esta Política de Privacidade descreve como o Stitch trata os dados do usuário,
+Esta Política de Privacidade descreve como o Caiws OS trata os dados do usuário,
 em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº
 13.709/2018) e com o Código de Defesa do Consumidor (CDC — Lei nº 8.078/1990).
 
@@ -12,7 +12,7 @@ em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei n�
 
 ### 1.1 Dados armazenados localmente (no próprio dispositivo)
 
-O Stitch armazena localmente apenas as informações necessárias para o seu
+O Caiws OS armazena localmente apenas as informações necessárias para o seu
 funcionamento:
 
 | Dado | Finalidade | Retenção |
@@ -27,7 +27,7 @@ funcionamento:
 
 ### 1.2 Dados NÃO coletados
 
-O Stitch **não coleta, não transmite e não compartilha**:
+O Caiws OS **não coleta, não transmite e não compartilha**:
 
 - Dados de telemetria ou estatísticas de uso.
 - Localização geográfica.
@@ -41,7 +41,7 @@ com consentimento explícito do usuário.
 
 ## 2. Base Legal (LGPD)
 
-O tratamento de dados pelo Stitch fundamenta-se nas seguintes bases legais
+O tratamento de dados pelo Caiws OS fundamenta-se nas seguintes bases legais
 previstas no art. 7º da LGPD:
 
 - **Execução de contrato** (art. 7º, V): os dados de conta são necessários para
@@ -72,7 +72,7 @@ Medidas técnicas implementadas para proteção dos dados:
 
 ## 5. Crianças e Adolescentes
 
-O Stitch não é direcionado a menores de 18 anos. Nos termos do art. 14 da
+O Caiws OS não é direcionado a menores de 18 anos. Nos termos do art. 14 da
 LGPD, o tratamento de dados de crianças e adolescentes requer consentimento
 específico de um dos pais ou responsável legal.
 

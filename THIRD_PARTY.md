@@ -1,8 +1,8 @@
 # Avisos de Componentes de Terceiros
-## Stitch — Versão 1.0
+## Caiws OS — Versão 1.0
 ### Caiws Solution — Novembro de 2026
 
-O Stitch incorpora os seguintes componentes de código aberto e recursos de
+O Caiws OS incorpora os seguintes componentes de código aberto e recursos de
 terceiros. Seus respectivos avisos de copyright e termos de licença são
 reproduzidos abaixo conforme exigido por cada licença.
 
@@ -10,7 +10,7 @@ reproduzidos abaixo conforme exigido por cada licença.
 
 ## 1. Limine Bootloader
 
-**Uso:** Carregador de boot UEFI/BIOS-legado que inicializa o kernel Stitch.  
+**Uso:** Carregador de boot UEFI/BIOS-legado que inicializa o kernel Caiws OS.  
 **Versão:** Limine 5.x  
 **Repositório:** https://github.com/limine-bootloader/limine
 
@@ -42,21 +42,48 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ---
 
-## 2. Fonte IBM PC VGA 8×16
+## 2. Fonte Spleen 8×16
 
 **Uso:** Fonte de bitmap usada para renderização de texto no terminal, tela de
-pânico e interface gráfica.  
-**Origem:** IBM PC VGA BIOS ROM Character Set — domínio público.
+pânico e interface gráfica (`kernel/gfx/font.h`).  
+**Origem:** https://github.com/fcambus/spleen, versão 2.3.0, com o arquivo original em `kernel/gfx/spleen`.  
+**Licença:** BSD 2-Clause
 
-A fonte de 8×16 pixels derivada do IBM PC VGA BIOS é considerada de domínio
-público, pois a IBM não registrou copyright sobre os glifos ASCII básicos da
-ROM VGA. Nenhuma restrição de uso se aplica.
+`scripts/gera_fonte.py` põe as letras na ordem que o sistema usa. Três desenhos que a
+Spleen não tem (`►`, `◄` e `∟`) são do Caiws OS.
+
+```
+Copyright (c) 2018-2026, Frederic Cambus
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS
+BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+```
 
 ---
 
 ## 3. Imagens de Plano de Fundo (Wallpapers)
 
-**Uso:** Imagens decorativas exibidas na área de trabalho do Stitch.  
+**Uso:** Imagens decorativas exibidas na área de trabalho do Caiws OS.  
 **Arquivos:** `coast.rgb565`, `forest_light.rgb565`, `alpine_lake.rgb565`,
 `misty_mountains.rgb565`
 
@@ -73,7 +100,7 @@ se aplica. Atribuição voluntária:
 
 ## 4. Compilador e Ferramentas de Construção
 
-O Stitch é compilado com as seguintes ferramentas de código aberto. Essas
+O Caiws OS é compilado com as seguintes ferramentas de código aberto. Essas
 ferramentas **não são redistribuídas** com o Software; apenas os binários
 resultantes da compilação são distribuídos.
 
@@ -91,7 +118,7 @@ e não afetam a licença do Software resultante.
 
 ## 5. Padrões e Especificações Implementados
 
-O Stitch implementa os seguintes padrões públicos sem incorporar código
+O Caiws OS implementa os seguintes padrões públicos sem incorporar código
 protegido:
 
 | Padrão | Referência | Observação |
@@ -109,7 +136,7 @@ protegido:
 
 ## 6. GridCraft, WordCraft, PDFCraft, DeckCraft, PhotoCraft (ArtCraft)
 
-**Uso:** Apps instalados como pacotes separados, no lugar do Stitch Office.  
+**Uso:** Apps instalados como pacotes separados, no lugar do Caiws Office.  
 **Versões:** GridCraft 0.20.0, WordCraft 0.22.0, PDFCraft 0.23.1, DeckCraft 0.20.0 e PhotoCraft 0.24.6, com a camada de janela do Caiws (`packages/artcraft`).  
 **Repositórios:** https://github.com/storytold/gridcraft, `/wordcraft`, `/pdfcraft`, `/deckcraft` e `/photocraft`; traduções e dados de idioma de https://github.com/storytold/craft-i18n  
 **Licença:** MIT ou Apache-2.0, à escolha.
@@ -127,11 +154,22 @@ em `LICENSE.txt`.
 **Uso:** App instalado como pacote separado (`packages/bloco`).  
 **Inspiração:** funções e aparência do Bloco de Notas de Matheus Abib, https://github.com/MatheusAbib/Bloco-de-Notas. Reescrito em Rust, sem código nem imagens do original.  
 **Bibliotecas:** egui (MIT ou Apache-2.0) e outras bibliotecas Rust.  
-**Fontes:** Inter, Source Serif 4, JetBrains Mono e Noto Emoji (OFL 1.1), Ubuntu (UFL 1.0), Hack e emoji-icon-font (MIT). Os textos das licenças estão em `packages/bloco/app/fontes` e no pacote, em `LICENSE.txt`.
+**Fontes:** Inter, Source Serif 4, JetBrains Mono e Noto Emoji (OFL 1.1), Ubuntu (UFL 1.0), Hack e emoji-icon-font (MIT). Os textos das licenças estão em `packages/bloco/app/fontes` e no pacote, em `LICENSE.txt`. A Inter também desenha a App Store, dentro do kernel (`kernel/gfx/letras.h`, feito por `scripts/gera_letras.py`).
 
 ---
 
-## 8. NetSurf e bibliotecas do Debian
+## 8. RustDesk Server
+
+**Uso:** app da App Store, instalado como pacote separado (`packages/rustdesk-server`). O `hbbs` e o `hbbr` são os originais, sem mudanças, compilados para o Caiws OS; o painel que os liga e desliga é do Caiws.  
+**Versão:** 1.1.16  
+**Repositório:** https://github.com/rustdesk/rustdesk-server  
+**Licença:** GNU Affero General Public License, versão 3. O texto vai no pacote, em `LICENSE-rustdesk-server.txt`.  
+**Código-fonte:** https://github.com/rustdesk/rustdesk-server/tree/1.1.16 e o `hbb_common` que ele aponta. `scripts/build_rustdesk.sh` baixa os dois nas revisões usadas e refaz os programas.  
+**Bibliotecas:** libsodium (ISC), SQLite (domínio público) e outras bibliotecas Rust sob MIT, Apache-2.0 e licenças parecidas.
+
+---
+
+## 9. NetSurf e bibliotecas do Debian
 
 **Uso:** navegador que vem na ISO, como pacote separado. Programa e bibliotecas são os binários do Debian 12, sem mudanças; só a biblioteca de janela (libSDL) é do Caiws.
 **Licenças:** NetSurf sob GPL versão 2; as bibliotecas (glibc, GnuTLS, OpenSSL, curl, FreeType e outras) sob GPL, LGPL, MIT, Apache-2.0 e outras licenças livres.
@@ -139,7 +177,7 @@ em `LICENSE.txt`.
 
 ---
 
-## 9. Navegador Stitch (feito a partir do Firefox)
+## 10. Navegador Caiws OS (feito a partir do Firefox)
 
 **Uso:** navegador do sistema, que vem na ISO como pacote separado. O WhatsApp também abre com ele: o pacote do WhatsApp só tem configuração e ícone, e mostra o site `web.whatsapp.com`.  
 **Origem:** Firefox ESR 153.9.0, do pacote `firefox-esr` do Debian 12, com as bibliotecas alsa-lib, libevent, libvpx, libX11 e NSPR, também do Debian.  
@@ -147,15 +185,15 @@ em `LICENSE.txt`.
 **Licenças:** Firefox e NSPR sob a Mozilla Public License 2.0 (https://www.mozilla.org/MPL/2.0/), com partes de terceiros sob outras licenças livres; alsa-lib sob LGPL versão 2.1 ou posterior; libevent e libvpx sob BSD; libX11 sob MIT.  
 **Código-fonte:** o arquivo `navegador-stitch-fontes.tar`, na mesma página de download da ISO.
 
-O Navegador Stitch não é um produto da Mozilla nem tem o apoio dela. Firefox e
-Mozilla são marcas da Fundação Mozilla. WhatsApp é marca da Meta, que não fez nem
-apoia este pacote.
+O Navegador Caiws OS não é um produto da Mozilla nem tem o apoio dela. Firefox e
+Mozilla são marcas da Fundação Mozilla. WhatsApp é marca da Meta e Telegram, do Telegram FZ-LLC; o pacote do Telegram só tem configuração e o ícone do projeto Telegram Web A (GPL-3.0). A Meta e o Telegram não fizeram nem
+apoiam este pacote.
 
 ---
 
-## 10. Base dos programas Linux (linux-base)
+## 11. Base dos programas Linux (linux-base)
 
-**Uso:** pacote separado, na ISO, com as bibliotecas que o Navegador Stitch e outros programas Linux com janela dividem.  
+**Uso:** pacote separado, na ISO, com as bibliotecas que o Navegador Caiws OS e outros programas Linux com janela dividem.  
 **Origem:** 78 pacotes-fonte do Debian 12, com os programas e bibliotecas sem mudanças. Entre eles: glibc, GTK 3, GLib, Pango, Cairo, FreeType, Fontconfig, HarfBuzz, GnuTLS, D-Bus, systemd, o servidor X (xorg-server) e as fontes DejaVu. A ponte entre o servidor X e as janelas do sistema é do Caiws.  
 **Licenças:** GPL, LGPL, MIT, BSD e outras licenças livres, conforme o pacote.  
 **Código-fonte:** o arquivo `linux-base-fontes.tar`, na mesma página de download da ISO.
@@ -166,9 +204,9 @@ mesmos avisos em `/usr/share/doc`.
 
 ---
 
-## 11. Ausência de Outros Componentes de Terceiros
+## 12. Ausência de Outros Componentes de Terceiros
 
-Salvo os listados acima, o Stitch **não incorpora** código de terceiros,
+Salvo os listados acima, o Caiws OS **não incorpora** código de terceiros,
 bibliotecas externas (libc, OpenSSL, etc.) ou dependências em tempo de execução.
 Todo o kernel, drivers, sistema de arquivos, gerenciador de memória, interface
 gráfica e aplicativos integrados são implementações originais de Caiws Solution.

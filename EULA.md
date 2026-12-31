@@ -1,10 +1,10 @@
 # Contrato de Licença de Usuário Final (EULA)
-## Stitch — Versão 1.0
+## Caiws OS — Versão 1.0
 ### Caiws Solution — Novembro de 2026
 
 **LEIA ESTE CONTRATO COM ATENÇÃO ANTES DE INSTALAR OU USAR O SOFTWARE.**
 
-Ao instalar, copiar ou utilizar o Stitch, você concorda com os termos deste
+Ao instalar, copiar ou utilizar o Caiws OS, você concorda com os termos deste
 Contrato de Licença de Usuário Final ("EULA"). Se você não concordar, não instale
 nem use o Software.
 
@@ -12,7 +12,7 @@ nem use o Software.
 
 ## 1. Definições
 
-- **"Software"**: o sistema operacional Stitch, incluindo kernel, interface
+- **"Software"**: o sistema operacional Caiws OS, incluindo kernel, interface
   gráfica, aplicativos integrados, instalador e gerenciador de pacotes.
 - **"Caiws Solution"**: a empresa detentora dos direitos autorais do Software.
 - **"Você"**: o usuário final, pessoa física ou jurídica, que aceita este EULA.
