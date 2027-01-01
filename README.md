@@ -14,7 +14,7 @@ O jeito mais fácil é a máquina pronta, já configurada:
 
 1. Baixe o arquivo `caiws-os-virtualbox.ova` e abra-o com dois cliques, ou use **Arquivo → Importar Appliance** no VirtualBox.
 2. Confirme em **Finalizar** e ligue a máquina **Caiws OS**.
-3. Clique em **Experimentar sem instalar**, ou em **Continuar** para instalar no disco virtual. Depois de instalar, ela já inicia pelo disco.
+3. Clique em **Experimentar agora**, ou em **Instalar o CAIWS OS** para instalar no disco virtual. Depois de instalar, ela já inicia pelo disco.
 
 Se o mouse ficar preso na janela, aperte o **Ctrl direito**.
 
@@ -28,7 +28,7 @@ O VirtualBox sugere 64 MB de memória para este tipo de sistema, e com isso ele 
 4. Rede: em Avançado, escolha a placa **Intel PRO/1000 MT Desktop (82540EM)**.
 5. Mouse: deixe em **Mouse PS/2**.
 6. Coloque a `caiws-os.iso` na unidade de CD e inicie.
-7. Clique em **Experimentar sem instalar** ou siga com a instalação. Depois de instalar, tire a ISO da unidade.
+7. Clique em **Experimentar agora** ou siga com a instalação. Depois de instalar, tire a ISO da unidade.
 
 ### Se aparecer um erro ao ligar
 
@@ -43,7 +43,7 @@ Precisa de um processador de 64 bits, 2 GB de memória e um pendrive.
 1. Grave a ISO no pendrive com o [balenaEtcher](https://etcher.balena.io) ou com o [Rufus](https://rufus.ie) no modo **DD**. Isso apaga o pendrive.
 2. No setup do computador, desligue o **Secure Boot**.
 3. Ligue o computador pelo pendrive (geralmente F7, F8, F11 ou F12).
-4. Clique em **Experimentar sem instalar**. O que for salvo nesse modo some ao desligar.
+4. Clique em **Experimentar agora**. O que for salvo nesse modo some ao desligar.
 
 Ainda não há Wi-Fi nem aceleração gráfica. A rede é por cabo, com placas Realtek RTL8111/8168, RTL8139 ou Intel 82540.
 
