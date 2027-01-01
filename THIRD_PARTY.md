@@ -226,7 +226,14 @@ mesmos avisos em `/usr/share/doc`.
 
 ---
 
-## 14. Ausência de Outros Componentes de Terceiros
+## 14. Miniaturas das fotos
+
+**Uso:** o programa `packages/miniaturas`, embutido no kernel, reduz as fotos para o Arquivos.  
+**Bibliotecas:** image, png, gif, image-webp e as de que elas precisam (MIT ou Apache-2.0); zune-jpeg e zlib-rs (Zlib); moxcms e pxfm (BSD-3-Clause ou Apache-2.0).
+
+---
+
+## 15. Ausência de Outros Componentes de Terceiros
 
 Salvo os listados acima, o Caiws OS **não incorpora** código de terceiros,
 bibliotecas externas (libc, OpenSSL, etc.) ou dependências em tempo de execução.
