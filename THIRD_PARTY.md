@@ -233,7 +233,15 @@ mesmos avisos em `/usr/share/doc`.
 
 ---
 
-## 15. Ausência de Outros Componentes de Terceiros
+## 15. Caxin e Guelê
+
+**Uso:** jogo instalado como pacote separado (`packages/caxin`).  
+**Bibliotecas:** QuickJS (MIT), pela rquickjs (MIT), que roda as regras do jogo; tiny-skia (BSD-3-Clause); ttf-parser (MIT ou Apache-2.0); para o jogo online, tungstenite (MIT ou Apache-2.0), rustls (MIT, Apache-2.0 ou ISC), ring (Apache-2.0 e ISC) e webpki-roots (CDLA-Permissive-2.0); e as de que elas precisam.  
+**Fontes:** Inter e Source Serif 4 (OFL 1.1), as mesmas do Bloco de Notas.
+
+---
+
+## 16. Ausência de Outros Componentes de Terceiros
 
 Salvo os listados acima, o Caiws OS **não incorpora** código de terceiros,
 bibliotecas externas (libc, OpenSSL, etc.) ou dependências em tempo de execução.
