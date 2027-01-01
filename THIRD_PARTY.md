@@ -154,7 +154,7 @@ em `LICENSE.txt`.
 **Uso:** App instalado como pacote separado (`packages/bloco`).  
 **Inspiração:** funções e aparência do Bloco de Notas de Matheus Abib, https://github.com/MatheusAbib/Bloco-de-Notas. Reescrito em Rust, sem código nem imagens do original.  
 **Bibliotecas:** egui (MIT ou Apache-2.0) e outras bibliotecas Rust.  
-**Fontes:** Inter, Source Serif 4, JetBrains Mono e Noto Emoji (OFL 1.1), Ubuntu (UFL 1.0), Hack e emoji-icon-font (MIT). Os textos das licenças estão em `packages/bloco/app/fontes` e no pacote, em `LICENSE.txt`. A Inter também desenha a App Store, dentro do kernel (`kernel/gfx/letras.h`, feito por `scripts/gera_letras.py`).
+**Fontes:** Inter, Source Serif 4, JetBrains Mono e Noto Emoji (OFL 1.1), Ubuntu (UFL 1.0), Hack e emoji-icon-font (MIT). Os textos das licenças estão em `packages/bloco/app/fontes` e no pacote, em `LICENSE.txt`. A Inter também desenha a App Store, dentro do kernel (`kernel/gfx/letras.h`, feito por `scripts/gera_letras.py`), e a tela de login (`scripts/gera_login.py`).
 
 ---
 
