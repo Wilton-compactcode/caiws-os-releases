@@ -45,7 +45,7 @@ Precisa de um processador de 64 bits, 2 GB de memória e um pendrive.
 3. Ligue o computador pelo pendrive (geralmente F7, F8, F11 ou F12).
 4. Clique em **Experimentar agora**. O que for salvo nesse modo some ao desligar.
 
-Ainda não há Wi-Fi nem aceleração gráfica. A rede é por cabo, com placas Realtek RTL8111/8168, RTL8139 ou Intel 82540.
+Ainda não há Wi-Fi nem aceleração gráfica em PCs e no VirtualBox. A rede é por cabo, com placas Realtek RTL8111/8168, RTL8139 ou Intel 82540.
 
 ## Conferir o arquivo
 
