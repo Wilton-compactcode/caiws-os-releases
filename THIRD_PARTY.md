@@ -193,9 +193,9 @@ em `LICENSE.txt`.
 
 ## 11. NetSurf e bibliotecas do Debian
 
-**Uso:** navegador que vem na ISO, como pacote separado. Programa e bibliotecas são os binários do Debian 12, sem mudanças; só a biblioteca de janela (libSDL) é do Caiws.
+**Uso:** navegador que vinha na ISO até a versão 0.7.9, como pacote separado. Programa e bibliotecas são os binários do Debian 12, sem mudanças; só a biblioteca de janela (libSDL) é do Caiws.
 **Licenças:** NetSurf sob GPL versão 2; as bibliotecas (glibc, GnuTLS, OpenSSL, curl, FreeType e outras) sob GPL, LGPL, MIT, Apache-2.0 e outras licenças livres.
-**Código-fonte:** o arquivo `netsurf-fontes.tar`, na mesma página de download da ISO, traz o código-fonte de todos os pacotes do Debian usados, com a licença de cada um em `debian/copyright`. A lista está em `FONTES.txt`, dentro dele.
+**Código-fonte:** o arquivo `netsurf-fontes.tar`, na página de download da versão 0.7.9, traz o código-fonte de todos os pacotes do Debian usados, com a licença de cada um em `debian/copyright`. A lista está em `FONTES.txt`, dentro dele.
 
 ---
 
