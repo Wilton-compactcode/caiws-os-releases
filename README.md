@@ -61,4 +61,4 @@ Conte o que aconteceu em [Issues](https://github.com/Wilton-compactcode/caiws-os
 
 ## Licença
 
-Software proprietário da Caiws Solution, gratuito para avaliação pessoal, estudo e uso não comercial: [LICENSE](LICENSE) e [EULA](EULA.md). Componentes de terceiros têm licenças próprias, em [THIRD_PARTY.md](THIRD_PARTY.md). O código-fonte dos programas do Debian incluídos fica junto de cada versão: `navegador-stitch-fontes.tar` (Navegador Caiws OS, feito a partir do Firefox), `linux-base-fontes.tar` (bibliotecas dos programas Linux) e `netsurf-fontes.tar` (NetSurf).
+Software proprietário da Caiws Solution, gratuito para avaliação pessoal, estudo e uso não comercial: [LICENSE](LICENSE) e [EULA](EULA.md). Componentes de terceiros têm licenças próprias, em [THIRD_PARTY.md](THIRD_PARTY.md). O código-fonte dos programas do Debian incluídos fica junto de cada versão: `navegador-stitch-fontes.tar` (Navegador Caiws OS, feito a partir do Firefox) e `linux-base-fontes.tar` (bibliotecas dos programas Linux). Até a 0.7.9, a ISO trazia também o NetSurf: o código dele, `netsurf-fontes.tar`, está na página da versão 0.7.9.
